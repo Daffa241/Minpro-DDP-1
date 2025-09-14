@@ -1,4 +1,4 @@
-# Minpro-DDP-1 
+# Minpro-DDP-1 Sistem Manajemen Katalog Game Multi-Platform
 Nama:  Daffa Rizqi Fadhillah
 NIM:  2509116068
 Prodi:  Sistem Informasi
